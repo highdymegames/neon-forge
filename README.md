@@ -1,34 +1,34 @@
-# Neon Forge — Indie Game Studio Website
+# HIGH DYME GAMES — Studio Website
 
-A responsive, multi-page static website made with plain HTML, CSS and JavaScript. It is ready for **GitHub Pages** hosting.
+A responsive cyberpunk-inspired, multi-page static website for an indie game studio. Built with HTML, CSS and vanilla JavaScript. No build step or framework required.
 
 ## Pages
-- `index.html` — Home / studio landing page
-- `games.html` — Game portfolio
-- `about.html` — Studio story and values
-- `devlog.html` — Development updates
-- `team.html` — Two-person team page
-- `contact.html` — Contact link (opens the visitor's email app)
+- `index.html` — studio homepage
+- `games.html` — project concepts (clearly marked unreleased)
+- `worlds.html` — story and lore files
+- `studio.html` — studio story, vision and values
+- `devlog.html` — development notes
+- `team.html` — developer and designer
+- `community.html` — community and feedback
+- `faq.html` — frequently asked questions
+- `contact.html` — official email contact
 
-## Preview locally
-Open `index.html` in your browser. No build tools or dependencies required.
+## Preview
+Open `index.html` in a browser. The CSS and JavaScript live in `assets/`.
 
-## Publish with GitHub Pages
-1. Create a new **public** repository on GitHub, for example `neon-forge`.
-2. Unzip this project and upload all files and folders to the repository's root. Make sure `index.html` is at the root, not inside another nested folder.
-3. On GitHub, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then click **Save**.
-6. Wait for GitHub Pages to deploy. Your site will be available at `https://YOUR-USERNAME.github.io/neon-forge/`.
+## GitHub Pages
+1. Create a public repository on GitHub.
+2. Upload **all files and folders inside this project**, keeping `index.html` at the repository root and keeping the `assets` folder intact.
+3. Open repository Settings → Pages.
+4. Set Source to **Deploy from a branch**, select `main` and `/(root)`, then Save.
+5. Your site will publish at `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`.
 
-For a user/organization site, name the repository `YOUR-USERNAME.github.io`; the URL will be `https://YOUR-USERNAME.github.io/`.
-
-## Customize before launch
-- Replace **Neon Forge** with your real studio name.
-- Replace the placeholder game concepts, team descriptions, and devlog copy with your actual details.
-- Change `hello@neonforge.games` in `contact.html` to your real contact email.
-- Replace the GitHub profile link in the footer with your studio's repository or organization URL.
-- Fonts load from Google Fonts; the site still works if they are unavailable, using fallback fonts.
+## Before launch
+- Update team descriptions/names if you want to show real names.
+- Update concept titles and story descriptions as your projects evolve.
+- The studio email is currently `highdymegames911@gmail.com`.
+- No city/location is displayed.
+- All game projects are explicitly marked as concepts; the site does not claim any released games.
 
 ## Notes
-This is a static site. The contact link uses `mailto:` and does not store form submissions. There is no backend, login, CMS, or database.
+Static website. Contact uses `mailto:`; it does not collect form submissions. Google Fonts are loaded remotely with local fallback fonts.
